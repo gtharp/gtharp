@@ -1,6 +1,6 @@
 ### Hi, I'm George
 
-Forever tinkerer, code and computer science enthusiast, and oil and gas nerd.
+I'm a computer and code enthusiast, an oil and gas nerd, and a bit of a bird and tree nerd too.
 
 - **[Oil, Visualized](https://visualizedoil.com)**: Texas mineral rights and royalties explained in plain English
 - **[Treelist](https://tree-list.com)**: a private tree log and life list for iPhone (coming soon)
