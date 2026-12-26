@@ -1,8 +1,11 @@
-- 👋 Hi, I’m @gtharp
+### Hi, I'm George
 
-- 📫 How to reach me: Georgetharp.org
+Forever tinkerer, code and computer science enthusiast, and oil and gas nerd.
 
-<!---
-gtharp/gtharp is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- **[Oil, Visualized](https://visualizedoil.com)**: Texas mineral rights and royalties explained in plain English
+- **[Treelist](https://tree-list.com)**: a private tree log and life list for iPhone (coming soon)
+- **[One-Point Safety](https://one-pointsafety.com)**: the NFL's oddest calls, strangest scores and rarest flags
+- **Mowmania**: a mowing game for yard enthusiasts
+- **Free Mac apps**: Mural, Beeliever and Netdatabar
+
+More at **[georgetharp.org](https://georgetharp.org)**
